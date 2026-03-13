@@ -31,7 +31,7 @@ The live demo is hosted on Hugging Face Spaces:
 
 ### Demo Data
 
-The demo uses real tri-axial accelerometer data from the [UCI Mobile Phone Accelerometer & Gyroscope Dataset](https://archive.ics.uci.edu/dataset/240) (CC BY 4.0), resampled to 85 Hz and composed into ~10-minute files. Pre-populated annotations showcase all activity types, flags, and inter-annotator variability.
+The demo uses real tri-axial accelerometer data from the [UCI Accelerometer Gyro Mobile Phone Dataset](https://archive.ics.uci.edu/dataset/755) (CC BY 4.0), resampled to 85 Hz and composed into ~10-minute files. Pre-populated annotations showcase all activity types, flags, and inter-annotator variability.
 
 ## Running the Demo Locally
 

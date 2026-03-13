@@ -23,21 +23,21 @@ Step-by-step recipes for common workflows.
 
 1. Select the annotation in the **summary table** below the plot
 2. Click the flag button (**Segment**, **Scoring**, or **Review**) to toggle it
-3. Flags are visual: diagonal stripes, dots, or checkerboard on the overlay
+3. Flags are visual: cross hatch, dots, or spiral on the overlay
 4. Click **Export** to save
 
 ## Adding a File-Level Review Flag
 
 You can flag an entire file without selecting a time range:
 
-1. Use the **Review** checkboxes in the sidebar under each activity type
+1. Use the **Review** multi-select widget in the sidebar under each activity type
 2. These create annotation rows with no start/end time — they represent a file-level flag
 3. Click **Export** to save
 
 ## Deleting an Annotation
 
 1. Select the annotation row in the summary table
-2. Click **Delete Selected**
+2. Click **Delete**
 3. Click **Export** to persist the deletion
 
 ## Reviewing Another User's Work (Admin)
@@ -54,7 +54,7 @@ You can flag an entire file without selecting a time range:
 1. Scroll to the **User Admin** panel at the bottom of the sidebar
 2. **Add a user**: Enter username and password, select role (admin/annotator), click Add
 3. **Remove a user**: Select from the list, click Remove
-4. **Change role**: Remove and re-add with the new role
+4. **Change role**: Use the role dropdown next to the user's name
 5. Changes take effect immediately across all sessions — no server restart needed
 
 ## Navigating Large Files Efficiently

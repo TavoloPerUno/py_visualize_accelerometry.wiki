@@ -14,9 +14,9 @@ Yes. File-level review flags (Segment, Scoring, Review) can be toggled without a
 
 | Flag | Hatch Pattern | Meaning |
 |------|--------------|---------|
-| Segment | Diagonal stripes | Segment-level issue flagged |
+| Segment | Cross hatch | Segment-level issue flagged |
 | Scoring | Dots | Scoring-level issue flagged |
-| Review | Checkerboard | Needs further review |
+| Review | Spiral | Needs further review |
 
 Flags can be combined on a single annotation.
 
@@ -25,9 +25,9 @@ Flags can be combined on a single annotation.
 | Activity | Color | Description |
 |----------|-------|-------------|
 | Chair Stand | Cyan | Lower-extremity strength test |
-| TUG (Timed Up and Go) | Magenta | Functional mobility test |
-| 3-Meter Walk | Green | Gait speed assessment |
-| 6-Minute Walk | Yellow | Aerobic capacity test |
+| TUG (Timed Up and Go) | Yellow | Functional mobility test |
+| 3-Meter Walk | Magenta | Gait speed assessment |
+| 6-Minute Walk | Green | Aerobic capacity test |
 
 ## Data & Performance
 
