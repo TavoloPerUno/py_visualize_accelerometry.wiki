@@ -1,6 +1,6 @@
 # HPC Quick Reference
 
-Condensed guide for daily use. For full details, see the [Slurm Deployment docs](https://tavoloperuno.github.io/py_visualize_accelerometry/).
+Condensed guide for daily use. For full details, see the [Slurm Deployment docs](https://tavoloperuno.github.io/py_visualize_accelerometry/slurm-deployment.html).
 
 ## One-Time Setup
 
